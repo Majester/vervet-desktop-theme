@@ -1,0 +1,19 @@
+{
+    "name": "Vervet",
+    "comment": "Custom theme based on the Vervet Monkey palette",
+    "use-theme-colors": false,
+    "foreground-color": "#CFC9BA",
+    "background-color": "#2E2B2A",
+    "cursor-foreground-color": "#2E2B2A",
+    "cursor-background-color": "#5BC2C7",
+    "highlight-foreground-color": "#2E2B2A",
+    "highlight-background-color": "#A57F56",
+    "use-cursor-color": true,
+    "use-highlight-color": true,
+    "palette": [
+        "#2E2B2A", "#D9383A", "#6B8E4E", "#A57F56",
+        "#4CA3A8", "#B85D6F", "#5BC2C7", "#CFC9BA",
+        "#4A4544", "#E85A5C", "#82A862", "#C29A6E",
+        "#72D2D7", "#D17A8C", "#7CE0E5", "#E5E0D3"
+    ]
+}

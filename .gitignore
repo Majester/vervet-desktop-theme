@@ -1,0 +1,23 @@
+# Linux & File Manager Thumbnails / Metadata
+.directory
+.Trash-*
+*~
+*.bak
+*.swp
+*.swo
+
+# macOS / Windows Finder & Explorer Artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE Directories
+.vscode/
+.idea/
+
+# Local Build / Staging Artifacts
+*.tar.gz
+*.zip
+build/
+dist/
+

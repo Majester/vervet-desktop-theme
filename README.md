@@ -1,0 +1,100 @@
+# Vervet Desktop Theme & Design System
+
+A cohesive dark and light desktop theme suite for **Linux Mint (Cinnamon)** and **Ubuntu (GNOME)** inspired by the Vervet Monkey color palette—pairing earthy neutrals (**Charcoal Shadow**, **Warm Silver Fur**, **Golden Ochre**) with vibrant accents (**Electric Turquoise**, **Crimson Coral**, **Foliage Green**).
+
+Includes GTK3/GTK4/Cinnamon themes, curated light & dark wallpaper slideshow folders, Papirus cyan folder integration, cursor auto-sync, system-tracking terminal profiles, and web stylesheets.
+
+---
+
+## Color Palette
+
+| Swatch Name | Hex | Pantone (Approx.) | RGB | CMYK | HSL |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Warm Silver Fur** | `#CFC9BA` | PANTONE 400 C | `207, 201, 186` | `0%, 3%, 10%, 19%` | `43°, 18%, 77%` |
+| **Golden Ochre** | `#A57F56` | PANTONE 4645 C | `165, 127, 86` | `0%, 23%, 48%, 35%` | `31°, 31%, 49%` |
+| **Charcoal Shadow** | `#2E2B2A` | PANTONE Black 7 C | `46, 43, 42` | `0%, 7%, 9%, 82%` | `15°, 5%, 17%` |
+| **Foliage Green** | `#6B8E4E` | PANTONE 7495 C | `107, 142, 78` | `25%, 0%, 45%, 44%` | `93°, 29%, 43%` |
+| **Electric Turquoise** | `#5BC2C7` | PANTONE 325 C | `91, 194, 199` | `54%, 3%, 0%, 22%` | `183°, 49%, 57%` |
+| **Crimson Coral** | `#D9383A` | PANTONE 179 C | `217, 56, 58` | `0%, 74%, 73%, 15%` | `359°, 68%, 54%` |
+
+---
+
+## Repository Structure
+
+```text
+vervet-desktop-theme/
+├── README.md
+├── install.sh                 # User-level or --system installer
+├── uninstall.sh               # Clean removal script
+├── scripts/
+│   ├── build-vervet-dark.sh   # Builds Vervet-Dark from Mint-Y-Dark or Yaru-dark
+│   ├── build-vervet-light.sh  # Builds Vervet-Light from Mint-Y or Yaru
+│   └── vervet-cursor-sync.sh  # Syncs mouse pointer when GTK theme switches
+├── terminal/
+│   ├── gnome-terminal.sh      # Creates system-theme-tracking Vervet profile
+│   ├── Vervet.json            # Tilix color scheme
+│   └── alacritty.toml         # Alacritty color scheme
+├── web/
+│   ├── vervet-palette.css     # CSS custom properties & utility classes
+│   ├── vervet-palette.scss    # SCSS map & @each loop
+│   └── tailwind.config.js     # Tailwind CSS color configuration
+└── wallpapers/
+    ├── light/                 # Light-mode wallpaper slideshow set
+    └── dark/                  # Dark-mode wallpaper slideshow set
+```
+
+---
+
+## Installation
+
+### 1. User-Level Install (Recommended)
+Installs themes to `~/.themes`, wallpapers to `~/.local/share/backgrounds/vervet/{light,dark}`, and configures the **Vervet** GNOME Terminal profile:
+
+```bash
+git clone https://github.com<your-username>/vervet-desktop-theme.git
+cd vervet-desktop-theme
+chmod +x install.sh uninstall.sh
+./install.sh
+```
+
+### 2. System-Wide Install (All Users & Login/Lock Screen)
+Installs themes to `/usr/share/themes` and wallpapers to `/usr/share/backgrounds/vervet/{light,dark}` so display managers (LightDM/GDM) can access them:
+
+```bash
+sudo ./install.sh --system
+```
+
+### 3. Recommended Icons & Automatic Day/Night Switching
+1. **Icons:** Install `papirus-icon-theme` and `papirus-folders`, then run:
+   ```bash
+   papirus-folders -C cyan --theme Papirus-Dark
+   papirus-folders -C cyan --theme Papirus-Light
+   ```
+2. **Automatic Theme & Slideshow Switching (Linux Mint Cinnamon):**
+   * Install the **Automatic dark/light themes** applet (*Panel → Right-click → Applets → Download*).
+   * Save your **Light Preset** using `Vervet-Light`, `Papirus-Light`, and the slideshow folder `~/.local/share/backgrounds/vervet/light`.
+   * Save your **Dark Preset** using `Vervet-Dark`, `Papirus-Dark`, and the slideshow folder `~/.local/share/backgrounds/vervet/dark`.
+3. **Automatic Cursor Sync:** Add `~/.local/bin/vervet-cursor-sync.sh` (or `/usr/local/bin/vervet-cursor-sync.sh`) to **Startup Applications** so your mouse pointer switches automatically alongside the theme.
+
+---
+
+## Uninstallation
+
+* **User-level removal:** `./uninstall.sh`
+* **System-wide removal:** `sudo ./uninstall.sh --system`
+
+---
+
+## Maintainer Notes: Pushing Wallpapers with Git LFS
+
+Because high-resolution wallpapers are binary assets, track `wallpapers/**` with **Git LFS** before pushing to keep repository clones fast:
+
+```bash
+git lfs install
+git lfs track "wallpapers/**"
+git add .gitattributes
+git add .
+git commit -m "Initial commit: Vervet theme suite and light/dark wallpapers"
+git push -u origin main
+```
+

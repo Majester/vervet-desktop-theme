@@ -1,0 +1,37 @@
+$palette: (
+  'warm-silver-fur': #CFC9BA,
+  'golden-ochre': #A57F56,
+  'charcoal-shadow': #2E2B2A,
+  'foliage-green': #6B8E4E,
+  'electric-turquoise': #5BC2C7,
+  'crimson-coral': #D9383A
+);
+
+:root {
+  @each $name, $hex in $palette {
+    --color-#{$name}: #{$hex};
+  }
+}
+
+@each $name, $hex in $palette {
+  .bg-#{$name} {
+    background-color: var(--color-#{$name});
+  }
+
+  .text-#{$name} {
+    color: var(--color-#{$name});
+  }
+
+  .border-#{$name} {
+    border-color: var(--color-#{$name});
+  }
+
+  .hover\:bg-#{$name}:hover {
+    background-color: var(--color-#{$name});
+  }
+
+  .hover\:text-#{$name}:hover {
+    color: var(--color-#{$name});
+  }
+}
+
