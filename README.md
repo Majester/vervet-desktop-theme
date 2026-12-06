@@ -8,6 +8,14 @@ Includes GTK3/GTK4/Cinnamon themes, curated light & dark wallpaper slideshow fol
 
 ---
 
+## Desktop Screenshots
+
+| Vervet-Dark (Cinnamon / GTK + Papirus-Dark) | Vervet-Light (Cinnamon / GTK + Papirus-Light) |
+| :---: | :---: |
+| ![Vervet Dark Desktop](screenshots/vervet-dark-desktop.png) | ![Vervet Light Desktop](screenshots/vervet-light-desktop.png) |
+
+---
+
 ## Wallpaper Gallery
 
 | Style | Light Mode (`Vervet-Light`) | Dark Mode (`Vervet-Dark`) |
@@ -53,6 +61,9 @@ vervet-desktop-theme/
 │   ├── gnome-terminal.sh                              # Creates system-theme-tracking Vervet profile
 │   ├── Vervet.json                                    # Tilix color scheme
 │   └── alacritty.toml                                 # Alacritty color scheme
+├── screenshots/
+│   ├── vervet-dark-desktop.png                        # Vervet-Dark desktop preview
+│   └── vervet-light-desktop.png                       # Vervet-Light desktop preview
 ├── web/
 │   ├── vervet-palette.css                             # CSS custom properties & utility classes
 │   ├── vervet-palette.scss                            # SCSS map & @each loop
