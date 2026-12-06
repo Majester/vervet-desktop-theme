@@ -16,7 +16,10 @@ Includes GTK3/GTK4/Cinnamon themes, curated light & dark wallpaper slideshow fol
 | **Fuzion** | ![Fuzion Light](wallpapers/light/vervet-light-wallpaper-fuzion.jpg) | ![Fuzion Dark](wallpapers/dark/vervet-dark-wallpaper-fuzion.jpg) |
 | **Watercolour** | ![Watercolour Light](wallpapers/light/vervet-light-wallpaper-watercolour.jpg) | ![Watercolour Dark](wallpapers/dark/vervet-dark-wallpaper-watercolour.jpg) |
 | **Expressionist** | ![Expressionist Light](wallpapers/light/vervet-light-wallpaper-expressionist.jpg) | ![Expressionist Dark](wallpapers/dark/vervet-dark-wallpaper-expressionist.jpg) |
-| **Waves** | ![Waves Light](wallpapers/light/vervet-light-wallpaper-waves.jpg) | ![Waves Dark](wallpapers/dark/vervet-dark-wallpaper-waves1.jpg) |
+| **Waves** | ![Waves Light](wallpapers/light/vervet-light-wallpaper-waves.jpg) | ![Waves Dark](wallpapers/dark/vervet-dark-wallpaper-waves.jpg) |
+
+| **Flow** | — | ![Flow Dark](wallpapers/dark/vervet-dark-wallpaper-flow.jpg) |
+| **String** | — | ![String Dark](wallpapers/dark/vervet-dark-wallpaper-string.jpg) |
 
 ---
 
