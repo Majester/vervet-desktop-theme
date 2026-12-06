@@ -51,7 +51,7 @@ vervet-desktop-theme/
 Installs themes to `~/.themes`, wallpapers to `~/.local/share/backgrounds/vervet/{light,dark}`, and configures the **Vervet** GNOME Terminal profile:
 
 ```bash
-git clone https://github.com<your-username>/vervet-desktop-theme.git
+git clone https://github.com/Majester/vervet-desktop-theme.git
 cd vervet-desktop-theme
 chmod +x install.sh uninstall.sh
 ./install.sh
